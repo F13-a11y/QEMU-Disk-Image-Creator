@@ -1,0 +1,2 @@
+﻿  dskt.cpp
+C:\Users\proda\source\repos\dskt\dskt\dskt.cpp(18,3): error C2146: sözdizimi hatası: ';' eksik ('cout' tanımlayıcısından önce)

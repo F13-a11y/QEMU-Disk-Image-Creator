@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dskt/dskt.vcxproj" Id="4499ae13-5342-478d-b35d-1aa910e7b506" />
+</Solution>
